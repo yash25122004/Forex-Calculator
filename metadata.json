@@ -1,0 +1,6 @@
+{
+  "name": "Trading Risk Calculator — Trade with Ronnn.",
+  "description": "Size every trade around how much of your account you are comfortable risking. Calculate exact lot size, stop loss, and take profit levels across Forex, Metals, and Crypto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
